@@ -1,4 +1,3 @@
-<!-- PEANUTS: a Peanuts Native profile and note (Banana Native has none for this title). -->
 # SD GUNDAM BATTLE ALLIANCE (`01002BE016054000`)
 
 Update 1.0.1 (v65536) over the base game 1.0.0 (v0), SDK 13.3.5. Bandai Namco / Artdink, Unreal Engine 4 (project `Gus`), NVN, CRIWARE sound through one 6-channel AudioOut. Modules `main`, `subsdk0` (NintendoSDK_movie, VP9 movies) and `sdk`. No add-on content in the dump this profile was made from. No companion.
