@@ -1,0 +1,60 @@
+2026-12-13 00:27:59.347 [start] build of SD GUNDAM BATTLE ALLIANCE (01002BE016054000), peanuts-native-0.2.1-dev, engine native
+2026-12-13 00:27:59.352 base: /storage/4A21-0000/pn-prep/SD GUNDAM BATTLE ALLIANCE [01002BE016054000][v0].xci (14 GB, 2026-12-13 00:01:17 +0100) holds base 01002BE016054000 v0
+2026-12-13 00:27:59.355 update: /storage/4A21-0000/pn-prep/SD GUNDAM BATTLE ALLIANCE [01002BE016054800][v65536].nsp (426.6 MB, 2026-12-13 00:01:23 +0100) holds update 01002BE016054800 v65536
+2026-12-13 00:27:59.358 takes in: the update v65536
+2026-12-13 00:27:59.359 game folder: /storage/4A21-0000/pn-prep, 40 GB free in /storage/4A21-0000/pn-prep
+2026-12-13 00:27:59.364 build folder: /storage/4A21-0000/pn-prep-build/01002BE016054000, 40 GB free in /storage/4A21-0000/pn-prep-build
+2026-12-13 00:27:59.366 companion: none chosen
+2026-12-13 00:27:59.368 memory: 7116 of 11265 MB free, swap 7574 of 8191 MB free
+2026-12-13 00:27:59.372 progress import 0 %: Loading keys (0 s)
+2026-12-13 00:27:59.377 import: keys loaded
+2026-12-13 00:27:59.383 import: 2 inputs, 14 GB, into /storage/4A21-0000/pn-prep-build/01002BE016054000/SD GUNDAM BATTLE ALLIANCE.nup (40 GB free in /storage/4A21-0000/pn-prep-build)
+2026-12-13 00:28:47.082 progress import 5 %: Importing the game files: 8 % (47 s)
+2026-12-13 00:29:40.042 progress import 10 %: Importing the game files: 17 % (100 s)
+2026-12-13 00:30:42.160 progress import 15 %: Importing the game files: 26 % (162 s)
+2026-12-13 00:31:53.893 progress import 20 %: Importing the game files: 39 % (234 s)
+2026-12-13 00:33:08.409 progress import 25 %: Importing the game files: 52 % (309 s)
+2026-12-13 00:34:19.002 progress import 30 %: Importing the game files: 65 % (379 s)
+2026-12-13 00:35:31.133 progress import 35 %: Importing the game files: 79 % (451 s)
+2026-12-13 00:36:41.932 progress import 40 %: Importing the game files: 92 % (522 s)
+2026-12-13 00:37:32.725 import: done in 573 s, 14 GB (24.5 MB/s)
+2026-12-13 00:37:32.729 game file: /storage/4A21-0000/pn-prep-build/01002BE016054000/SD GUNDAM BATTLE ALLIANCE.nup (14 GB, 2026-12-13 00:37:26 +0100)
+2026-12-13 00:37:32.732 work folder: /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work
+2026-12-13 00:37:32.736 progress prepare 43 %: Checking the game files (573 s)
+2026-12-13 00:37:32.848 prepare: job /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/job.json (new), pack /storage/4A21-0000/pn-prep-build/01002BE016054000/pack
+2026-12-13 00:37:36.861 progress prepare 43 %: Converting the game's code (577 s)
+2026-12-13 00:37:39.873 progress prepare 43 %: Converting the game's code (0 %) (580 s)
+2026-12-13 00:37:40.878 progress prepare 43 %: Converting the game's code (581 s)
+2026-12-13 00:37:56.935 progress prepare 45 %: Converting the game's code (597 s)
+2026-12-13 00:38:15.092 progress prepare 46 %: Converting the game's code (6 %) (615 s)
+2026-12-13 00:39:12.720 progress prepare 50 %: Converting the game's code (33 %) (673 s)
+2026-12-13 00:40:11.214 progress prepare 53 %: Finding the shaders (731 s)
+2026-12-13 00:40:28.276 progress prepare 54 %: Finding the shaders: 0 of 44 files (748 s)
+2026-12-13 00:40:30.397 progress prepare 55 %: Finding the shaders: 4 of 44 files (751 s)
+2026-12-13 00:41:10.630 progress prepare 57 %: Making shaders for this phone (791 s)
+2026-12-13 00:41:12.638 progress prepare 58 %: Making shaders for this phone: 0 of 29,055 (793 s)
+2026-12-13 00:41:13.649 progress prepare 58 %: Making shaders for this phone (794 s)
+2026-12-13 00:41:15.679 progress prepare 58 %: Making shaders for this phone: 64 of 29,055 (796 s)
+2026-12-13 00:41:28.822 progress prepare 60 %: Making shaders for this phone: 1,472 of 29,055 (809 s)
+2026-12-13 00:41:36.923 progress prepare 65 %: Making shaders for this phone: 2,432 of 29,055 (817 s)
+2026-12-13 00:41:49.079 progress prepare 70 %: Making shaders for this phone: 3,584 of 29,055 (829 s)
+2026-12-13 00:42:09.281 progress prepare 75 %: Making shaders for this phone: 5,696 of 29,055 (849 s)
+2026-12-13 00:42:46.746 progress prepare 80 %: Making shaders for this phone: 9,600 of 29,055 (887 s)
+2026-12-13 00:43:39.361 progress prepare 85 %: Making shaders for this phone: 14,848 of 29,055 (940 s)
+2026-12-13 00:44:35.076 progress prepare 90 %: Making shaders for this phone: 20,224 of 29,055 (995 s)
+2026-12-13 00:45:11.487 progress prepare 95 %: Making shaders for this phone: 26,903 of 29,055 (1032 s)
+2026-12-13 00:45:27.630 prepare: the job failed at shaders: Making shaders for this phone stopped. Some shaders could not be made. Try anyway builds the game without them, so some effects may not show. (build-shaders-failed: Making shaders for this phone, code 1, 5 of 29055 shaders did not build: no library written (DMSH_VK_REQUIRE_ALL) Making shaders for this phone ended with code 1. Last error: 5 of 29055 shaders did not build: no library written (DMSH_VK_REQUIRE_ALL) Log: /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/logs/shaders.log)
+2026-12-13 00:45:27.632 prepare: failed with the Try anyway fix (Making shaders for this phone stopped. Some shaders could not be made. Try anyway builds the game without them, so some effects may not show.): going on with the checks relaxed
+2026-12-13 00:45:27.662 progress prepare 97 %: Trying anyway: Making shaders for this phone (1048 s)
+2026-12-13 00:45:28.669 progress prepare 97 %: Saving the shaders (1049 s)
+2026-12-13 00:45:35.694 progress prepare 98 %: Making shaders for this phone: 29,050 of 29,055 (1056 s)
+2026-12-13 00:45:41.718 progress prepare 98 %: Saving the shaders (1062 s)
+2026-12-13 00:46:16.269 progress prepare 99 %: Checking the saved shaders (1096 s)
+2026-12-13 00:46:26.339 progress prepare 99 %: Saving the shaders (1106 s)
+2026-12-13 00:46:28.351 progress prepare 99 %: Finishing up (1109 s)
+2026-12-13 00:46:53.689 prepare: the job is done
+2026-12-13 00:46:53.693 progress prepare 99 %: Build finished (1134 s)
+2026-12-13 00:46:53.819 runtime shaders: 0 missing from the pack of SD GUNDAM BATTLE ALLIANCE, but the title compiles none at run time: nothing to capture
+2026-12-13 00:46:53.834 progress companion 99 %: No dual-screen companion chosen (1134 s)
+2026-12-13 00:46:53.847 progress done 100 %: SD GUNDAM BATTLE ALLIANCE is ready to play. 5 of its 29,055 shaders could not be made, so some effects may not show. Its build log lists them. (1134 s)
+2026-12-13 00:46:53.853 [end] ready: SD GUNDAM BATTLE ALLIANCE is ready to play. 5 of its 29,055 shaders could not be made, so some effects may not show. Its build log lists them. (after 18 min 54 s)

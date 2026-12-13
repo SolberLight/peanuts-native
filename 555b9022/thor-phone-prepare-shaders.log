@@ -1,0 +1,553 @@
+== 2026-12-13 00:41:10 peanuts-native-0.2.1-dev, engine native: dm/peanuts/reuse/shader_reuse.py --target vulkan /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/pkg /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/lib
+[pack] 2026-12-13 00:41:10 shaders: memory 11265 MB, free 6366 MB, 0 earlier kills: 4 workers, 3 translator calls
+delta: none (no /data/data/dev.nxnative.android.peanutstest/files/pack/804507e09b5be785/repo/dm/games/01002BE016054000/vk_delta.tsv): a full build
+translating 29055 shaders of 29055 (0 already in /data/user/0/dev.nxnative.android.peanutstest/no_backup/xlate/01002BE016054000; 6 at a time, 64 a translator call)
+progress 0 29055 translate
+shader workers: 4 processes (/system/bin/linker64 /data/user/0/dev.nxnative.android.peanutstest/files/pack/804507e09b5be785/python/bin/nxpack_worker), one translator call each at a time
+progress 64 29055 translate
+progress 128 29055 translate
+progress 192 29055 translate
+progress 256 29055 translate
+progress 320 29055 translate
+progress 384 29055 translate
+progress 448 29055 translate
+progress 512 29055 translate
+progress 576 29055 translate
+progress 640 29055 translate
+progress 704 29055 translate
+progress 768 29055 translate
+progress 832 29055 translate
+progress 896 29055 translate
+progress 960 29055 translate
+progress 1024 29055 translate
+progress 1088 29055 translate
+progress 1152 29055 translate
+progress 1216 29055 translate
+progress 1280 29055 translate
+progress 1344 29055 translate
+progress 1408 29055 translate
+progress 1472 29055 translate
+progress 1536 29055 translate
+progress 1600 29055 translate
+progress 1664 29055 translate
+progress 1728 29055 translate
+progress 1792 29055 translate
+progress 1856 29055 translate
+progress 1920 29055 translate
+progress 1984 29055 translate
+progress 2048 29055 translate
+progress 2112 29055 translate
+progress 2176 29055 translate
+progress 2240 29055 translate
+progress 2304 29055 translate
+progress 2368 29055 translate
+progress 2432 29055 translate
+progress 2496 29055 translate
+progress 2560 29055 translate
+progress 2624 29055 translate
+progress 2688 29055 translate
+progress 2752 29055 translate
+progress 2816 29055 translate
+progress 2880 29055 translate
+progress 2944 29055 translate
+progress 3008 29055 translate
+progress 3072 29055 translate
+progress 3136 29055 translate
+progress 3200 29055 translate
+progress 3264 29055 translate
+progress 3328 29055 translate
+progress 3392 29055 translate
+progress 3456 29055 translate
+progress 3520 29055 translate
+progress 3584 29055 translate
+progress 3648 29055 translate
+progress 3712 29055 translate
+progress 3776 29055 translate
+progress 3840 29055 translate
+progress 3904 29055 translate
+progress 3968 29055 translate
+progress 4032 29055 translate
+progress 4096 29055 translate
+progress 4160 29055 translate
+progress 4224 29055 translate
+progress 4288 29055 translate
+progress 4352 29055 translate
+progress 4416 29055 translate
+progress 4480 29055 translate
+progress 4544 29055 translate
+progress 4608 29055 translate
+progress 4672 29055 translate
+progress 4736 29055 translate
+progress 4800 29055 translate
+progress 4864 29055 translate
+progress 4928 29055 translate
+progress 4992 29055 translate
+progress 5056 29055 translate
+progress 5120 29055 translate
+progress 5184 29055 translate
+progress 5248 29055 translate
+progress 5312 29055 translate
+progress 5376 29055 translate
+progress 5440 29055 translate
+progress 5504 29055 translate
+progress 5568 29055 translate
+progress 5632 29055 translate
+progress 5696 29055 translate
+progress 5760 29055 translate
+progress 5824 29055 translate
+progress 5888 29055 translate
+progress 5952 29055 translate
+progress 6016 29055 translate
+progress 6080 29055 translate
+progress 6144 29055 translate
+progress 6208 29055 translate
+progress 6272 29055 translate
+progress 6336 29055 translate
+progress 6400 29055 translate
+progress 6464 29055 translate
+progress 6528 29055 translate
+progress 6592 29055 translate
+progress 6656 29055 translate
+progress 6720 29055 translate
+progress 6784 29055 translate
+progress 6848 29055 translate
+progress 6912 29055 translate
+progress 6976 29055 translate
+progress 7040 29055 translate
+progress 7104 29055 translate
+progress 7168 29055 translate
+progress 7232 29055 translate
+progress 7296 29055 translate
+progress 7360 29055 translate
+progress 7424 29055 translate
+progress 7488 29055 translate
+progress 7552 29055 translate
+progress 7616 29055 translate
+progress 7680 29055 translate
+progress 7744 29055 translate
+progress 7808 29055 translate
+progress 7872 29055 translate
+progress 7936 29055 translate
+progress 8000 29055 translate
+progress 8064 29055 translate
+progress 8128 29055 translate
+progress 8192 29055 translate
+progress 8256 29055 translate
+progress 8320 29055 translate
+progress 8384 29055 translate
+progress 8448 29055 translate
+progress 8512 29055 translate
+progress 8576 29055 translate
+progress 8640 29055 translate
+progress 8704 29055 translate
+progress 8768 29055 translate
+progress 8832 29055 translate
+progress 8896 29055 translate
+progress 8960 29055 translate
+progress 9024 29055 translate
+progress 9088 29055 translate
+progress 9152 29055 translate
+progress 9216 29055 translate
+progress 9280 29055 translate
+progress 9344 29055 translate
+progress 9408 29055 translate
+progress 9472 29055 translate
+progress 9536 29055 translate
+progress 9600 29055 translate
+progress 9664 29055 translate
+progress 9728 29055 translate
+progress 9792 29055 translate
+progress 9856 29055 translate
+progress 9920 29055 translate
+progress 9984 29055 translate
+progress 10048 29055 translate
+progress 10112 29055 translate
+progress 10176 29055 translate
+progress 10240 29055 translate
+progress 10304 29055 translate
+progress 10368 29055 translate
+progress 10432 29055 translate
+progress 10496 29055 translate
+progress 10560 29055 translate
+progress 10624 29055 translate
+progress 10688 29055 translate
+progress 10752 29055 translate
+progress 10816 29055 translate
+progress 10880 29055 translate
+progress 10944 29055 translate
+progress 11008 29055 translate
+progress 11072 29055 translate
+progress 11136 29055 translate
+progress 11200 29055 translate
+progress 11264 29055 translate
+progress 11328 29055 translate
+progress 11392 29055 translate
+progress 11456 29055 translate
+progress 11520 29055 translate
+progress 11584 29055 translate
+progress 11648 29055 translate
+progress 11712 29055 translate
+progress 11776 29055 translate
+progress 11840 29055 translate
+progress 11904 29055 translate
+progress 11968 29055 translate
+progress 12032 29055 translate
+progress 12096 29055 translate
+progress 12160 29055 translate
+progress 12224 29055 translate
+progress 12288 29055 translate
+progress 12352 29055 translate
+progress 12416 29055 translate
+progress 12480 29055 translate
+progress 12544 29055 translate
+progress 12608 29055 translate
+progress 12672 29055 translate
+progress 12736 29055 translate
+progress 12800 29055 translate
+progress 12864 29055 translate
+progress 12928 29055 translate
+progress 12992 29055 translate
+progress 13056 29055 translate
+progress 13120 29055 translate
+progress 13184 29055 translate
+progress 13248 29055 translate
+progress 13312 29055 translate
+progress 13376 29055 translate
+progress 13440 29055 translate
+progress 13504 29055 translate
+progress 13568 29055 translate
+progress 13632 29055 translate
+progress 13696 29055 translate
+progress 13760 29055 translate
+progress 13824 29055 translate
+progress 13888 29055 translate
+progress 13952 29055 translate
+progress 14016 29055 translate
+progress 14080 29055 translate
+progress 14144 29055 translate
+progress 14208 29055 translate
+progress 14272 29055 translate
+progress 14336 29055 translate
+progress 14400 29055 translate
+progress 14464 29055 translate
+progress 14528 29055 translate
+progress 14592 29055 translate
+progress 14656 29055 translate
+progress 14720 29055 translate
+progress 14784 29055 translate
+progress 14848 29055 translate
+progress 14912 29055 translate
+progress 14976 29055 translate
+progress 15040 29055 translate
+progress 15104 29055 translate
+progress 15168 29055 translate
+progress 15232 29055 translate
+progress 15296 29055 translate
+progress 15360 29055 translate
+progress 15424 29055 translate
+progress 15488 29055 translate
+progress 15552 29055 translate
+progress 15616 29055 translate
+progress 15680 29055 translate
+progress 15744 29055 translate
+progress 15808 29055 translate
+progress 15872 29055 translate
+progress 15936 29055 translate
+progress 16000 29055 translate
+progress 16064 29055 translate
+progress 16128 29055 translate
+progress 16192 29055 translate
+progress 16256 29055 translate
+progress 16320 29055 translate
+progress 16384 29055 translate
+progress 16448 29055 translate
+progress 16512 29055 translate
+progress 16576 29055 translate
+progress 16640 29055 translate
+progress 16704 29055 translate
+progress 16768 29055 translate
+progress 16832 29055 translate
+progress 16896 29055 translate
+progress 16960 29055 translate
+progress 17024 29055 translate
+progress 17088 29055 translate
+progress 17152 29055 translate
+progress 17216 29055 translate
+progress 17280 29055 translate
+progress 17344 29055 translate
+progress 17408 29055 translate
+progress 17472 29055 translate
+progress 17536 29055 translate
+progress 17600 29055 translate
+progress 17664 29055 translate
+progress 17728 29055 translate
+progress 17792 29055 translate
+progress 17856 29055 translate
+progress 17920 29055 translate
+progress 17984 29055 translate
+progress 18048 29055 translate
+progress 18112 29055 translate
+progress 18176 29055 translate
+progress 18240 29055 translate
+progress 18304 29055 translate
+progress 18368 29055 translate
+progress 18432 29055 translate
+progress 18496 29055 translate
+progress 18560 29055 translate
+progress 18624 29055 translate
+progress 18688 29055 translate
+progress 18752 29055 translate
+progress 18816 29055 translate
+progress 18880 29055 translate
+progress 18944 29055 translate
+progress 19008 29055 translate
+progress 19072 29055 translate
+progress 19136 29055 translate
+progress 19200 29055 translate
+progress 19264 29055 translate
+progress 19328 29055 translate
+progress 19392 29055 translate
+progress 19456 29055 translate
+progress 19520 29055 translate
+progress 19584 29055 translate
+progress 19648 29055 translate
+progress 19712 29055 translate
+progress 19776 29055 translate
+progress 19840 29055 translate
+progress 19904 29055 translate
+progress 19968 29055 translate
+progress 20032 29055 translate
+progress 20096 29055 translate
+progress 20160 29055 translate
+progress 20224 29055 translate
+progress 20288 29055 translate
+progress 20352 29055 translate
+progress 20416 29055 translate
+progress 20439 29055 translate
+progress 20503 29055 translate
+progress 20567 29055 translate
+stage: checking which shaders work together
+progress 20631 29055 translate
+progress 20695 29055 translate
+progress 20759 29055 translate
+progress 20823 29055 translate
+progress 20887 29055 translate
+progress 20951 29055 translate
+progress 21015 29055 translate
+progress 21079 29055 translate
+progress 21143 29055 translate
+progress 21207 29055 translate
+progress 21271 29055 translate
+progress 21335 29055 translate
+progress 21399 29055 translate
+progress 21463 29055 translate
+progress 21527 29055 translate
+progress 21591 29055 translate
+progress 21655 29055 translate
+progress 21719 29055 translate
+progress 21783 29055 translate
+progress 21847 29055 translate
+progress 21911 29055 translate
+progress 21975 29055 translate
+progress 22039 29055 translate
+progress 22103 29055 translate
+progress 22167 29055 translate
+progress 22231 29055 translate
+progress 22295 29055 translate
+progress 22359 29055 translate
+progress 22423 29055 translate
+progress 22487 29055 translate
+progress 22551 29055 translate
+progress 22615 29055 translate
+progress 22679 29055 translate
+progress 22743 29055 translate
+progress 22807 29055 translate
+progress 22871 29055 translate
+progress 22935 29055 translate
+progress 22999 29055 translate
+progress 23063 29055 translate
+progress 23127 29055 translate
+progress 23191 29055 translate
+progress 23255 29055 translate
+progress 23319 29055 translate
+progress 23383 29055 translate
+progress 23447 29055 translate
+progress 23511 29055 translate
+progress 23575 29055 translate
+progress 23639 29055 translate
+progress 23703 29055 translate
+progress 23767 29055 translate
+progress 23831 29055 translate
+progress 23895 29055 translate
+progress 23959 29055 translate
+progress 24023 29055 translate
+progress 24087 29055 translate
+progress 24151 29055 translate
+progress 24215 29055 translate
+progress 24279 29055 translate
+progress 24343 29055 translate
+progress 24407 29055 translate
+progress 24471 29055 translate
+progress 24535 29055 translate
+progress 24599 29055 translate
+progress 24663 29055 translate
+progress 24727 29055 translate
+progress 24791 29055 translate
+progress 24855 29055 translate
+progress 24919 29055 translate
+progress 24983 29055 translate
+progress 25047 29055 translate
+progress 25111 29055 translate
+progress 25175 29055 translate
+progress 25239 29055 translate
+progress 25303 29055 translate
+progress 25367 29055 translate
+progress 25431 29055 translate
+progress 25495 29055 translate
+progress 25559 29055 translate
+progress 25623 29055 translate
+progress 25687 29055 translate
+progress 25751 29055 translate
+progress 25815 29055 translate
+progress 25879 29055 translate
+progress 25943 29055 translate
+progress 26007 29055 translate
+progress 26071 29055 translate
+progress 26135 29055 translate
+progress 26199 29055 translate
+progress 26263 29055 translate
+progress 26327 29055 translate
+progress 26391 29055 translate
+progress 26455 29055 translate
+progress 26519 29055 translate
+progress 26583 29055 translate
+progress 26647 29055 translate
+progress 26711 29055 translate
+progress 26775 29055 translate
+progress 26839 29055 translate
+progress 26903 29055 translate
+progress 26967 29055 translate
+progress 27031 29055 translate
+progress 27095 29055 translate
+progress 27159 29055 translate
+progress 27223 29055 translate
+progress 27287 29055 translate
+progress 27351 29055 translate
+progress 27415 29055 translate
+progress 27479 29055 translate
+progress 27543 29055 translate
+progress 27607 29055 translate
+progress 27671 29055 translate
+progress 27735 29055 translate
+progress 27799 29055 translate
+progress 27863 29055 translate
+progress 27927 29055 translate
+progress 27991 29055 translate
+progress 28055 29055 translate
+progress 28119 29055 translate
+progress 28183 29055 translate
+progress 28247 29055 translate
+progress 28311 29055 translate
+progress 28375 29055 translate
+progress 28439 29055 translate
+progress 28503 29055 translate
+progress 28567 29055 translate
+progress 28631 29055 translate
+progress 28695 29055 translate
+progress 28759 29055 translate
+progress 28823 29055 translate
+progress 28887 29055 translate
+progress 28951 29055 translate
+progress 29015 29055 translate
+progress 29055 29055 translate
+stage: gathering the shaders: 0 of 29,055
+stage: gathering the shaders: 3,098 of 29,055
+stage: gathering the shaders: 6,665 of 29,055
+stage: gathering the shaders: 9,592 of 29,055
+stage: gathering the shaders: 12,213 of 29,055
+stage: gathering the shaders: 15,903 of 29,055
+stage: gathering the shaders: 18,208 of 29,055
+stage: gathering the shaders: 21,027 of 29,055
+stage: gathering the shaders: 27,264 of 29,055
+progress 29055 29055 library
+[RED] reflection failed: 5 shaders, e.g. 185785ee26ef334c: more than 64 bindings in one stage
+[RED] 5 of 29055 shaders did not build: no library written (DMSH_VK_REQUIRE_ALL)
+[pack] 2026-12-13 00:45:26 shaders: the tool ended with code 1 after 4 min 16 s
+[pack] 2026-12-13 00:45:26 failed: shaders stopped with code 1: 5 of 29055 shaders did not build: no library written (DMSH_VK_REQUIRE_ALL) (log: /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/logs/shaders.log)
+== 2026-12-13 00:45:27 peanuts-native-0.2.1-dev, engine native: dm/peanuts/reuse/shader_reuse.py --target vulkan /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/pkg /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/lib
+[retry] translating again, it failed before: 185785ee26ef334c: reflection failed: more than 64 bindings in one stage
+[retry] translating again, it failed before: 7a3c22b3a65f6736: reflection failed: more than 64 bindings in one stage
+[retry] translating again, it failed before: 916ade4af8bc4c77: reflection failed: more than 64 bindings in one stage
+[retry] translating again, it failed before: 96d4d846e703d830: reflection failed: more than 64 bindings in one stage
+[retry] translating again, it failed before: b2d563dc0574924a: reflection failed: more than 64 bindings in one stage
+[pack] 2026-12-13 00:45:29 shaders: memory 11265 MB, free 6197 MB, 0 earlier kills: 4 workers, 3 translator calls
+delta: none (no /data/data/dev.nxnative.android.peanutstest/files/pack/804507e09b5be785/repo/dm/games/01002BE016054000/vk_delta.tsv): a full build
+translating 5 shaders of 29055 (29050 already in /data/user/0/dev.nxnative.android.peanutstest/no_backup/xlate/01002BE016054000; 6 at a time, 64 a translator call)
+progress 29050 29055 translate
+progress 29055 29055 translate
+stage: gathering the shaders: 0 of 29,055
+stage: gathering the shaders: 3,697 of 29,055
+stage: gathering the shaders: 6,168 of 29,055
+stage: gathering the shaders: 9,922 of 29,055
+stage: gathering the shaders: 13,654 of 29,055
+stage: gathering the shaders: 14,905 of 29,055
+stage: gathering the shaders: 18,670 of 29,055
+stage: gathering the shaders: 23,585 of 29,055
+stage: gathering the shaders: 27,016 of 29,055
+progress 29055 29055 library
+stage: saving the shaders: 0 of 559 MB
+stage: saving the shaders: 119 of 559 MB
+stage: saving the shaders: 141 of 559 MB
+stage: saving the shaders: 161 of 559 MB
+stage: saving the shaders: 181 of 559 MB
+stage: saving the shaders: 201 of 559 MB
+stage: saving the shaders: 224 of 559 MB
+stage: saving the shaders: 244 of 559 MB
+stage: saving the shaders: 267 of 559 MB
+stage: saving the shaders: 286 of 559 MB
+stage: saving the shaders: 292 of 559 MB
+stage: saving the shaders: 313 of 559 MB
+stage: saving the shaders: 333 of 559 MB
+stage: saving the shaders: 355 of 559 MB
+stage: saving the shaders: 376 of 559 MB
+stage: saving the shaders: 399 of 559 MB
+stage: saving the shaders: 414 of 559 MB
+stage: saving the shaders: 433 of 559 MB
+stage: saving the shaders: 452 of 559 MB
+stage: saving the shaders: 474 of 559 MB
+stage: saving the shaders: 495 of 559 MB
+stage: saving the shaders: 497 of 559 MB
+stage: saving the shaders: 509 of 559 MB
+stage: saving the shaders: 510 of 559 MB
+stage: saving the shaders: 510 of 559 MB
+stage: saving the shaders: 524 of 559 MB
+stage: saving the shaders: 527 of 559 MB
+stage: saving the shaders: 528 of 559 MB
+stage: saving the shaders: 529 of 559 MB
+stage: saving the shaders: 535 of 559 MB
+stage: saving the shaders: 549 of 559 MB
+stage: writing the shaders to the phone's storage
+stage: finishing the saved shaders
+progress 29055 29055 check
+stage: checking the 29,055 saved shaders
+progress 29055 29055 done
+shaders 29055: ok 29050, reflection failed 5
+  by stage: cs 694/694, gs 48/48, ps 19820/19825, vs 8488/8488
+  [reflection failed]     5  more than # bindings in one stage
+modules 55844, every one valid for spirv-val --target-env vulkan1.3 (8536 with the GL depth constant); library /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/lib/v-cbe3ef255d8a/dmsh_vk.lib: 602.0 MB (2061.6 MB of SPIR-V before compression)
+flags: alpha_test 19811, early_z 21, gl_depth 8536, int_out 13222, no_facts 28356, subgroup 538
+modules by variant: base 29050, uint 14531, uint_mixed 12197, shuffle_lds 66; translator answers: subgroup size 64, storage buffer alignment 64, geometry passthrough by the shader, gather bias 8 bits
+capabilities: ImageBuffer 29050, ImageGatherExtended 29050, ImageQuery 29050, SampledBuffer 29050, Shader 29050, DrawParameters 8488, StorageImageWriteWithoutFormat 685, GroupNonUniformBallot 538, GroupNonUniformShuffle 538, GroupNonUniformVote 538, Geometry 48, SampleRateShading 2
+extensions: none
+binding kinds: tex+samp 290002, cbuf 135302, support 29050, c1 23826, tbuf 16922, drvcb 9704, sbuf 7117, img 920, ubo_ptr 17, tex+samp_tex 17
+most set-0 bindings in one shader: cs 28, gs 2, ps 64, vs 20 (range 64 a stage)
+shaders with a binding whose slot was not decoded 0, with an unrecognized binding kind 0
+min / max / clamp made NaN-exact (NMin / NMax / NClamp): 748170 in 25851 shaders
+driver segment reads: c0 in 7068 shaders, c2 in 2636 shaders; vertex shaders reading the base instance word c0 + 0x644: 0; c0 read at a computed index: 0
+64-bit float types left: 0 shaders; FP64 lowered to FP32 by the translator: 0
+vertex shaders padded for their pixel shaders: 8487; integer-only inputs retyped: 0 inputs
+compute modules with their shuffles through workgroup memory (MOD_SHUFFLE_LDS): 66
+post-passes: native (libdmsh_spvn) 5, redone in Python 0; finish 0.0 s of thread time
+library: game 01002BE016054000, inputs c0a5da0def00, chain 077302b21a05, vk chain cbe3ef255d8a
+reuse: this library kept for the next build of this game (574 MB)
+[pack] 2026-12-13 00:46:28 shaders: the tool ended with code 0 after 0 min 58 s

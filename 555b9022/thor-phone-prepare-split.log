@@ -1,0 +1,63 @@
+== 2026-12-13 00:40:10 peanuts-native-0.2.1-dev, engine native: dm/gfx/tools/shader_split.py /storage/4A21-0000/pn-prep-build/01002BE016054000/SD GUNDAM BATTLE ALLIANCE.nup:update/65536/romfs /storage/4A21-0000/pn-prep-build/01002BE016054000/SD GUNDAM BATTLE ALLIANCE.nup:update/65536/exefs/main /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/pkg /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/shader_map.tsv /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/shader_facts.tsv /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/shader_pairs.tsv /storage/4A21-0000/pn-prep-build/01002BE016054000/01002BE016054000-work/ondevice/split/pso_pairs.tsv
+[pack] 2026-12-13 00:40:10 split: memory 11265 MB, free 7030 MB, 0 earlier kills: 4 workers, 3 translator calls
+stage: listing the game's files
+stage: reading the game's code
+stage: looking for shaders in the game's code
+targeted UE pak: 773 of 221,695 members hold the shaders of the profile's shader_map.tsv; only these are read
+targeted split: 29 of 107 RomFS files hold the shaders of the profile's shader_map.tsv (main build 0b9f1b331a7d6e73bdacc80200e272e5); only these are scanned
+stage: reading the 29 files that hold shaders
+split: J=4, workers /system/bin/linker64 /data/user/0/dev.nxnative.android.peanutstest/files/pack/804507e09b5be785/python/bin/nxpack_worker
+progress: 0/44
+progress: 0/44
+progress: 0/44
+progress: 4/44
+progress: 6/44
+progress: 6/44
+progress: 12/44
+progress: 17/44
+progress: 18/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 19/44
+progress: 20/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 21/44
+progress: 23/44
+progress: 23/44
+progress: 26/44
+progress: 31/44
+progress: 31/44
+progress: 31/44
+progress: 31/44
+progress: 31/44
+progress: 31/44
+progress: 32/44
+progress: 36/44
+progress: 36/44
+progress: 38/44
+progress: 41/44
+progress: 43/44
+progress: 44/44
+split reuse: 0 of 0 files kept (unchanged since a split before), 0 of them scanned to check, 0 not keyed (archives, files without a hash)
+stage: sorting the shaders found
+single-stage programs: 8,488 vertex shaders are paired with a cover of 1 pixel shader(s) (1a449f90aff7f220)
+stage: comparing the shaders found with the app's list
+targeted split: its tables are the profile's, byte for byte
+split: decoded with the ooz worker; its tables are the profile's
+stage: saving the shaders found
+shaders: 29055 (compute 694, geometry 48, pixel 19825, vertex 8488); sources game 26002, global 1554, engine 1499; compute shader answers 694 rows; variation pairs 8488
+[pack] 2026-12-13 00:41:01 split: the tool ended with code 0 after 0 min 50 s
